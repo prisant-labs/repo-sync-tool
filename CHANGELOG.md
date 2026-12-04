@@ -475,6 +475,13 @@ specs, plans, hygiene gates) lives in `docs/internal/release-plans/`.
 
 ### Security
 
+- **Two more newly published library flaws are fixed.** The URL parser could
+  overflow its stack on deeply nested `blob:` addresses (RUSTSEC-2026-0592),
+  and the cookie library could repeat a private-cookie nonce in a process that
+  forks (RUSTSEC-2026-0594). RepoSync handles neither kind of input from
+  untrusted sources, but both are updated: `url` to 2.5.9 and `cookie` to
+  0.18.3.
+
 - **A newly published flaw in the compression library is fixed.** RepoSync
   reads Git data through a library that uses zlib, and versions of its zlib
   wrapper before 1.1.33 could overflow a memory buffer (RUSTSEC-2026-0544).
