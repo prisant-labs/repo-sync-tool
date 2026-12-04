@@ -74,7 +74,8 @@ of scope.
 
 RepoSync is **public beta** software. During the v0.9.x line, release binaries are
 unsigned on every platform. The production updater signing key landed in PR #99
-(production updater signing key), but no release has been signed with it yet,
+(production updater signing key) and was replaced on 2026-12-04, before any release
+used it. No release has been signed with it yet,
 so the auto-update path is not live: an installed copy will not update itself.
 Two consequences worth stating plainly:
 
