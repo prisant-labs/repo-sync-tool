@@ -60,7 +60,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEM5QThBNDA0QUFFMDU1NzQKUldSMFZlQ3FCS1NveVFGWGlsVXkzRUhzWnpPTGRVd2hGWkZTVTFUazJLYTVXTDZvb3ZqTStrRVYK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDY0RUYxQzM0RTk1MDFCMjcKUldRbkcxRHBOQnp2Wkt2RWNqalFXUlVKNHVObjJMM3E4MjFUWG5tZ0gyU2RCZHhYcUJicVhvcHAK",
       "endpoints": [
         "https://github.com/prisant-labs/repo-sync-tool/releases/latest/download/latest.json"
       ],

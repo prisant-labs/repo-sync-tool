@@ -43,7 +43,13 @@ The steps below are ORDERED; each depends on the one before it.
 2. **Commit the real public key** to `plugins.updater.pubkey` in
    `src-tauri/tauri.conf.json`, replacing the ship-dark placeholder. This is what
    `updates::updater_is_live` inspects, and it is compiled INTO each build. **DONE
-   2026-09-22**, same PR: the committed key is minisign key id `C9A8A404AAE05574`.
+   2026-09-22**, same PR, as minisign key id `C9A8A404AAE05574`. **Replaced
+   2026-12-04** by key id `64EF1C34E9501B27`: the first key's password was lost, and the
+   CI secrets did not match each other, so the first release dry run with the secrets
+   failed with "Wrong password for that key". No release was ever signed with the first
+   key, and v0.9.0 predates it, so no installed copy trusted it and nothing needed a
+   bridging release. A new password was checked against its saved copy before the
+   secrets were set.
 3. **Verify the release workflow's updater arguments** before relying on a real cut.
    `.github/workflows/release.yml` still carries an explicit note that how its args
    thread through (Tauri CLI vs cargo passthrough) needs confirming. Related and
