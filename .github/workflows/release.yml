@@ -478,7 +478,14 @@ jobs:
           tagName: ${{ github.ref_name }}
           releaseName: RepoSync ${{ github.ref_name }}
           releaseDraft: true
-          prerelease: true
+          # A full release, not a prerelease (decided 2026-12-01). The in-app updater
+          # reads releases/latest/download/latest.json, and
+          # GitHub's "latest" release never points at a prerelease, so a prerelease would
+          # update nobody. The draft still needs a human to publish it.
+          prerelease: false
           releaseBody: |
             See CHANGELOG.md for this version's notes.
+            The Windows installers are not code-signed, so Windows shows a SmartScreen
+            "unknown publisher" warning on first run: choose More info, then Run anyway.
+            Updates are signed, and the app checks that signature before installing one.
             macOS build is UNSIGNED (beta). Windows is the primary supported target.
