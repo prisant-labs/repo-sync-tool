@@ -475,6 +475,12 @@ specs, plans, hygiene gates) lives in `docs/internal/release-plans/`.
 
 ### Security
 
+- **Three newly published flaws in the JSON library are fixed.** A crafted
+  input could overflow the stack (RUSTSEC-2026-0650), one way of reading raw
+  JSON skipped validation (RUSTSEC-2026-0649), and one kind of map could
+  produce a malformed error message (RUSTSEC-2026-0659). `serde_json` is
+  updated to 1.0.157.
+
 - **Two more newly published library flaws are fixed.** The URL parser could
   overflow its stack on deeply nested `blob:` addresses (RUSTSEC-2026-0592),
   and the cookie library could repeat a private-cookie nonce in a process that
