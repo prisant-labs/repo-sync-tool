@@ -1,8 +1,10 @@
 # CLAUDE.md - RepoSync
 
-`AGENTS.md` at the repo root is authoritative: project map, build/verify commands, hard
-conventions, the shell-crate chokepoint rule, doc-update cadence, and canon pointers. Read it
-first. This file only adds what is Claude-specific and does not repeat AGENTS.md content.
+@AGENTS.md
+
+The line above loads `AGENTS.md`, which is authoritative: project map, build/verify commands, hard
+conventions, the shell-crate chokepoint rule, doc-update cadence, and canon pointers. This file
+only adds what is Claude-specific and does not repeat AGENTS.md content.
 
 ## Claude-specific notes
 
